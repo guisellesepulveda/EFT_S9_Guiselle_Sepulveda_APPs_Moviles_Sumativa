@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">VeterinariaApp</string>
+    <string name="permiso_leer_pedidos_label">Leer pedidos de VeterinariaApp</string>
+    <string name="permiso_leer_pedidos_desc">Permite a la app leer los pedidos (cliente, mascota, estado y total) registrados en VeterinariaApp.</string>
+    <string name="permiso_escribir_pedidos_label">Modificar el estado de pedidos de VeterinariaApp</string>
+    <string name="permiso_escribir_pedidos_desc">Permite actualizar el estado de los pedidos de VeterinariaApp.</string>
+</resources>

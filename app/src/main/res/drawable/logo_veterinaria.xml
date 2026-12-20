@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logotipo de la clínica: huella sobre un círculo con una cruz médica. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="112dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Fondo -->
+    <path
+        android:fillColor="#00796B"
+        android:pathData="M4,54a50,50 0 1,0 100,0a50,50 0 1,0 -100,0" />
+    <path
+        android:fillColor="#4DB6AC"
+        android:pathData="M12,54a42,42 0 1,0 84,0a42,42 0 1,0 -84,0" />
+    <!-- Dedos -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,46a7,9 0 1,0 14,0a7,9 0 1,0 -14,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,33a7,9 0 1,0 14,0a7,9 0 1,0 -14,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,33a7,9 0 1,0 14,0a7,9 0 1,0 -14,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,46a7,9 0 1,0 14,0a7,9 0 1,0 -14,0" />
+    <!-- Almohadilla -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,68a17,15 0 1,0 34,0a17,15 0 1,0 -34,0" />
+    <!-- Cruz médica -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M51.5,60h5v6h6v5h-6v6h-5v-6h-6v-5h6z" />
+</vector>

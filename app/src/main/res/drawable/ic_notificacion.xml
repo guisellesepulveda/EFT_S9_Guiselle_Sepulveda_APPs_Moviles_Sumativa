@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono monocromo para la barra de estado (huella). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M27,46a7,9 0 1,0 14,0a7,9 0 1,0 -14,0M39,33a7,9 0 1,0 14,0a7,9 0 1,0 -14,0M55,33a7,9 0 1,0 14,0a7,9 0 1,0 -14,0M67,46a7,9 0 1,0 14,0a7,9 0 1,0 -14,0M37,68a17,15 0 1,0 34,0a17,15 0 1,0 -34,0" />
+</vector>

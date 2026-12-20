@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="23" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-18T23:58:40" hostname="localhost">
+  <testsuite name="com.example.veterinariaapp.CompartirIntentTest" tests="2" failures="0" errors="0" skipped="0" time="3.525" timestamp="2026-12-18T23:58:40" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5556" />
+    </properties>
+    <testcase name="compartir_lanzaChooserConActionSend" classname="com.example.veterinariaapp.CompartirIntentTest" time="2.131" />
+    <testcase name="correo_lanzaSendToMailto" classname="com.example.veterinariaapp.CompartirIntentTest" time="1.394" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.ComponentesAndroidTest" tests="11" failures="0" errors="0" skipped="0" time="3.942" timestamp="2026-12-18T23:58:40" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5556" />
+    </properties>
+    <testcase name="provider_tiposMime" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.004" />
+    <testcase name="provider_insertNoSoportado" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.001" />
+    <testcase name="receiver_sincronizaAlRecibirLaAccion" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.323" />
+    <testcase name="deepLink_resuelveASeguimiento" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.008" />
+    <testcase name="provider_protegidoConPermisosPropios" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.002" />
+    <testcase name="provider_consultaUnPedidoPorId" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.004" />
+    <testcase name="provider_eliminaPedidoPorId" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.604" />
+    <testcase name="receiver_declaradoConIntentFilter" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.001" />
+    <testcase name="service_llevaElPedidoDeEnCaminoALlegado" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="2.675" />
+    <testcase name="provider_actualizaEstado" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.007" />
+    <testcase name="provider_consultaTodosLosPedidos" classname="com.example.veterinariaapp.ComponentesAndroidTest" time="0.313" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.DeepLinkUiTest" tests="1" failures="0" errors="0" skipped="0" time="1.000" timestamp="2026-12-18T23:58:40" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5556" />
+    </properties>
+    <testcase name="enlaceConfirmacion_muestraElPedido" classname="com.example.veterinariaapp.DeepLinkUiTest" time="1.000" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.DisenoAdaptableUiTest" tests="3" failures="0" errors="0" skipped="0" time="3.160" timestamp="2026-12-18T23:58:40" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5556" />
+    </properties>
+    <testcase name="tablet_840dp_usaDosColumnas" classname="com.example.veterinariaapp.DisenoAdaptableUiTest" time="1.016" />
+    <testcase name="tablet_1280dp_limitaAnchoContenido" classname="com.example.veterinariaapp.DisenoAdaptableUiTest" time="1.016" />
+    <testcase name="telefono_360dp_usaLayoutCompacto" classname="com.example.veterinariaapp.DisenoAdaptableUiTest" time="1.128" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.NavegacionUiTest" tests="4" failures="0" errors="0" skipped="0" time="6.713" timestamp="2026-12-18T23:58:40" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5556" />
+    </properties>
+    <testcase name="principal_abrePedidosConIntentExplicito" classname="com.example.veterinariaapp.NavegacionUiTest" time="1.752" />
+    <testcase name="formulario_validaEnTiempoReal" classname="com.example.veterinariaapp.NavegacionUiTest" time="2.055" />
+    <testcase name="principal_muestraLogoResumenYBotones" classname="com.example.veterinariaapp.NavegacionUiTest" time="1.081" />
+    <testcase name="menuHamburguesa_abrePedidos" classname="com.example.veterinariaapp.NavegacionUiTest" time="1.825" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.NotificacionCitasTest" tests="2" failures="0" errors="0" skipped="0" time="2.723" timestamp="2026-12-18T23:58:40" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5556" />
+    </properties>
+    <testcase name="citaLejana_noGeneraAviso" classname="com.example.veterinariaapp.NotificacionCitasTest" time="1.611" />
+    <testcase name="citaEnLaProximaHora_generaAvisoUnaSolaVez" classname="com.example.veterinariaapp.NotificacionCitasTest" time="1.112" />
+  </testsuite>
+</testsuites>
